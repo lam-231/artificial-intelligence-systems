@@ -1,0 +1,5 @@
+Експеримент,template,multi_label,threshold,Прийнято прикладів,Accuracy
+Базова (дефолт),This example is {}.,False,0.0,20/20,1.0
+Зміна 1: UA template,Цей текст стосується теми: {}.,False,0.0,20/20,1.0
+Зміна 2: multi_label=True,This example is {}.,True,0.0,20/20,1.0
+Зміна 3: поріг 0.5,This example is {}.,False,0.5,17/20,0.85

@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+solution/demo_output/
+solution/twinks.json

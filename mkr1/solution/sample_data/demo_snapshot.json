@@ -1,0 +1,268 @@
+{
+  "snapshot_time": "2026-12-20T15:00:00Z",
+  "source": "SYNTHETIC_DEMO_SNAPSHOT (не реальні дані клану)",
+  "clan": {
+    "tag": "#G9JUGR9U",
+    "name": "Гонджа",
+    "clanScore": 74200,
+    "clanWarTrophies": 3180,
+    "members": 8,
+    "donationsPerWeek": 2310
+  },
+  "members": {
+    "items": [
+      {
+        "tag": "#P1000001",
+        "name": "Artem",
+        "role": "coLeader",
+        "trophies": 9000,
+        "donations": 480,
+        "donationsReceived": 240,
+        "lastSeen": "20261220T144000.000Z"
+      },
+      {
+        "tag": "#P1000002",
+        "name": "Taras_UA",
+        "role": "leader",
+        "trophies": 8850,
+        "donations": 420,
+        "donationsReceived": 200,
+        "lastSeen": "20261220T120000.000Z"
+      },
+      {
+        "tag": "#P1000003",
+        "name": "Maksym",
+        "role": "elder",
+        "trophies": 8420,
+        "donations": 360,
+        "donationsReceived": 240,
+        "lastSeen": "20261220T103000.000Z"
+      },
+      {
+        "tag": "#P1000004",
+        "name": "Bohdan",
+        "role": "member",
+        "trophies": 8100,
+        "donations": 310,
+        "donationsReceived": 160,
+        "lastSeen": "20261220T091500.000Z"
+      },
+      {
+        "tag": "#P1000005",
+        "name": "Oleg_ZHT",
+        "role": "member",
+        "trophies": 7900,
+        "donations": 260,
+        "donationsReceived": 200,
+        "lastSeen": "20261219T210000.000Z"
+      },
+      {
+        "tag": "#P1000006",
+        "name": "Dima",
+        "role": "member",
+        "trophies": 7650,
+        "donations": 210,
+        "donationsReceived": 180,
+        "lastSeen": "20261218T190000.000Z"
+      },
+      {
+        "tag": "#P1000007",
+        "name": "GhostPlayer",
+        "role": "member",
+        "trophies": 7100,
+        "donations": 0,
+        "donationsReceived": 40,
+        "lastSeen": "20261215T080000.000Z"
+      },
+      {
+        "tag": "#P1000008",
+        "name": "Vlad_Alt",
+        "role": "elder",
+        "trophies": 7500,
+        "donations": 270,
+        "donationsReceived": 160,
+        "lastSeen": "20261219T140000.000Z"
+      }
+    ]
+  },
+  "current_race": {
+    "state": "full",
+    "sectionIndex": 2,
+    "periodType": "warDay",
+    "clan": {
+      "tag": "#G9JUGR9U",
+      "name": "Гонджа",
+      "fame": 12450,
+      "repairPoints": 0,
+      "periodPoints": 2100,
+      "participants": [
+        {
+          "tag": "#P1000001",
+          "name": "Artem",
+          "fame": 2800,
+          "decksUsed": 12,
+          "decksUsedToday": 4,
+          "boatAttacks": 0
+        },
+        {
+          "tag": "#P1000002",
+          "name": "Taras_UA",
+          "fame": 2450,
+          "decksUsed": 11,
+          "decksUsedToday": 4,
+          "boatAttacks": 1
+        },
+        {
+          "tag": "#P1000003",
+          "name": "Maksym",
+          "fame": 2100,
+          "decksUsed": 10,
+          "decksUsedToday": 2,
+          "boatAttacks": 0
+        },
+        {
+          "tag": "#P1000004",
+          "name": "Bohdan",
+          "fame": 2250,
+          "decksUsed": 11,
+          "decksUsedToday": 4,
+          "boatAttacks": 0
+        },
+        {
+          "tag": "#P1000005",
+          "name": "Oleg_ZHT",
+          "fame": 1750,
+          "decksUsed": 9,
+          "decksUsedToday": 0,
+          "boatAttacks": 0
+        },
+        {
+          "tag": "#P1000006",
+          "name": "Dima",
+          "fame": 700,
+          "decksUsed": 4,
+          "decksUsedToday": 0,
+          "boatAttacks": 2
+        },
+        {
+          "tag": "#P1000007",
+          "name": "GhostPlayer",
+          "fame": 0,
+          "decksUsed": 0,
+          "decksUsedToday": 0,
+          "boatAttacks": 0
+        },
+        {
+          "tag": "#P1000008",
+          "name": "Vlad_Alt",
+          "fame": 400,
+          "decksUsed": 2,
+          "decksUsedToday": 0,
+          "boatAttacks": 0
+        }
+      ]
+    },
+    "clans": [
+      {
+        "tag": "#CLAN1111",
+        "name": "Kyiv Legends",
+        "fame": 13100,
+        "periodPoints": 2400
+      },
+      {
+        "tag": "#G9JUGR9U",
+        "name": "Гонджа",
+        "fame": 12450,
+        "periodPoints": 2100
+      },
+      {
+        "tag": "#CLAN2222",
+        "name": "Lviv Warriors",
+        "fame": 11800,
+        "periodPoints": 1800
+      },
+      {
+        "tag": "#CLAN3333",
+        "name": "Polissya Team",
+        "fame": 9600,
+        "periodPoints": 1400
+      },
+      {
+        "tag": "#CLAN4444",
+        "name": "Dnipro Force",
+        "fame": 8200,
+        "periodPoints": 1100
+      }
+    ]
+  },
+  "war_log": {
+    "items": [
+      {
+        "seasonId": 130,
+        "sectionIndex": 1,
+        "standings": [
+          {
+            "rank": 2,
+            "trophyChange": 20,
+            "clan": {
+              "tag": "#G9JUGR9U",
+              "name": "Гонджа",
+              "fame": 28400,
+              "participants": [
+                {
+                  "tag": "#P1000001",
+                  "fame": 3200
+                },
+                {
+                  "tag": "#P1000002",
+                  "fame": 2900
+                },
+                {
+                  "tag": "#P1000003",
+                  "fame": 2600
+                },
+                {
+                  "tag": "#P1000004",
+                  "fame": 2500
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "seasonId": 130,
+        "sectionIndex": 0,
+        "standings": [
+          {
+            "rank": 3,
+            "trophyChange": 10,
+            "clan": {
+              "tag": "#G9JUGR9U",
+              "name": "Гонджа",
+              "fame": 25100,
+              "participants": [
+                {
+                  "tag": "#P1000001",
+                  "fame": 2800
+                },
+                {
+                  "tag": "#P1000002",
+                  "fame": 2550
+                },
+                {
+                  "tag": "#P1000003",
+                  "fame": 2400
+                },
+                {
+                  "tag": "#P1000004",
+                  "fame": 2300
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
